@@ -42,7 +42,7 @@ QUESTION: {question}"""
 
         with st.chat_message("assistant"):
             with st.spinner("Checking manuals..."):
-                response = client.models.generate_content(model="gemini-3.5-flash-light", contents=prompt)
+                response = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
                 st.write(response.text)
 else:
     st.info("👈 Open the sidebar to upload one or more PDF manuals to get started.")
